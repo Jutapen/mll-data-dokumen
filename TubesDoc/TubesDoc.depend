@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1796272534 source:d:\jutapen file\tugas besar matkul\tubesdoc\main.cpp
+	<iostream>
+	<limits>
+	"mll.h"
+
+1796272757 d:\jutapen file\tugas besar matkul\tubesdoc\mll.h
+	<string>
+
+1796024611 source:d:\jutapen file\tugas besar matkul\tubesdoc\mll.cpp
+	"mll.h"
+	<iostream>
+
